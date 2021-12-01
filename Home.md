@@ -16,7 +16,8 @@ Rôles:
 * tout nouveau client, 
 * la banque.
 
-Réponses aux besoins: par le biais d'une notification, le client est informé en temps réel de solde solde qu'il lui reste et par le biais de notification une proposition d'emprunt lui est proposé ou bien une proposition d 'épargne.
+Réponses aux besoins: 
+Par le biais d'une notification, le client est informé en temps réel du solde qu'il lui reste et une proposition d'emprunt lui est proposé ou bien une proposition d 'épargne.
 
 Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).
 
