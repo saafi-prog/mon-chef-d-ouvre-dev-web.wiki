@@ -1,6 +1,6 @@
-#Wiki de mon projet chef d'œuvre
+# Wiki de mon projet chef d'œuvre
 
-##Pitch du projet
+## Pitch du projet
 quoi( problème) pour qui (utilisateurs) comment (solutions):
 
 Pour éviter se retrouver dans le rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de contrôler son budget 
@@ -31,7 +31,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
 * la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
 
-##Identifier les principales fonctionnalités.
+## Identifier les principales fonctionnalités.
 >  Créer un compte client : avec un e-mail et un mot de passe. Vérification du titulaire par l 'envoie d'un code par sms. Entrer le code et se connecter. 
 >  En cas d 'oublie de mot de passe ---> réinitialiser le mot de passe.---> se connecter.
 >  Cliquer sur un lien menant à la proposition.
