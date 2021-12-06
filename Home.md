@@ -2,19 +2,20 @@
 
 ##Pitch du projet
 quoi( problème) pour qui (utilisateurs) comment (solutions):
-Pour éviter se retrouver au rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de contrôler de ces dépenses via une notification ( sms , e-mail )  envoyé instantanément  au titulaire de compte pour l'informer du solde qui lui reste **en tant réel**. Le parfond est fixé à 100 euros (ou bien fixé ce solde au préalable  par le titulaire du compte) . Dés qu'il affranchit le plafond ou le dépasse, une notification est envoyé avec  une proposition d'emprunt. Le client aura la possibilité d'accepter ou  de refuser l'offre d'emprunt.
-Dans le cas où le plafonds n 'est pas dépassé à la fin du mois (le 28 de chaque mois) le client reçoit une notification pour une proposition d'une solution d'épargne.
+Pour éviter se retrouver au rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de contrôler ses dépenses via une notification ( sms , e-mail )  envoyé instantanément  au titulaire de compte l'informant du solde qui lui reste **en tant réel**. Le plafond est fixé à 100 euros. Dés que le titulaire du compte bancaire affranchit le plafond ou le dépasse, une notification est envoyé instantanément avec  une proposition d'emprunt. la somme proposé est définie dans une fourchette comprise entre 100euro à 300 euros, avec des options en palier de 50 euros.
+En se connectant à son compte avec son identifiant et un mot de passe ,le client se rend au lien de la notification. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt , soit de la refuser.
+Une autre proposition d'épargne sera envoyé au client par un mail ou  un SMS. Cette notification lui sera proposé vers la fin de chaque mois, à la date du 28 de chaque mois. Elle se déclenche si le compte du client est soldé de la somme supérieure ou égal à 100 euros. 
 
 quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
 
-quoi : Eviter de se retrouver en rouge dans le compte bancaire et  avoir le contrôle sur son budget **en temps réel**. Deux notifications différente selon les deux cas 
+Quoi : Pour toutes personnes titulaire d 'un compte bancaire qui n' arrivent pas à gérer leur budget et se trouve fréquemment dans le rouge. Cette application leur permet de recevoir notifications différente selon les deux cas ci dessous: 
 * 1. solde au compte < 100 proposition d 'emprunt (crédit de consommation);
 * 1. Solde au compte > à 100 euros , proposition pour épargner.
 
 Rôles: 
-* tout personne titulaire d 'un compte bancaire 
-* tout nouveau client, 
-* la banque.
+* Toute personne titulaire d'un compte bancaire : peut se connecter à son compte , accéder à la notification et décider suivant la proposition de l'accepter ou de la refuser.
+* Tout futur client: peut s'inscrire et dès la création de son compte, il bénéficiera de cette application.  
+* La banque???
 
 Réponses aux besoins: 
 Par le biais d'une notification, le client est informé en temps réel du solde qu'il lui reste et une proposition d'emprunt lui est proposé ou bien une proposition d 'épargne.
