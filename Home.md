@@ -15,12 +15,11 @@ quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
 * 1. Solde au compte > à 100 euros , proposition pour épargner.
 
 **Rôles:** 
-* Toute personne titulaire d'un compte bancaire : peut se connecter à son compte , accéder à la notification et décider suivant la proposition de l'accepter ou de la refuser.
-* Tout futur client: peut s'inscrire et dès la création de son compte, il bénéficiera de cette application.  
-* La banque: peut restreindre le client à accéder à son compte si ne respecte pas certaines règles générale d'utilisation ou représente un risque sur la sécurité  
+* Toute personne titulaire d'un compte bancaire : peut se connecter à son compte , accéder à la notification et décider suivant la proposition de l'accepter ou de la refuser, fixer la somme de l 'emprunt.
+* Tout futur client: peut s'inscrire et dès la création de son compte, il bénéficiera de cette application. 
 
 Réponses aux besoins: 
-Par le biais d'une notification, le client est informé en temps réel du solde qu'il lui reste et une proposition d'emprunt lui est proposé ou bien une proposition d 'épargne.
+Par le biais d'une notification, le client est informé en temps réel de son solde au compte. Il aura la possibilité de gérer son compte et de recevoir des solutions d 'emprunt ou une solution d 'épargne. 
 
 Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).
 
@@ -28,20 +27,16 @@ Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
 
 * Le titulaire du compte ou tout nouveau client est responsable de la gestion de son solde. C'est lui qui accepte ou refuse la proposition d'emprunt/Investissement. 
-* la banque : qui envoie la notification par le biais de l 'application.
 
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
 * la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
 
 ##Identifier les principales fonctionnalités.
->  Créer un compte client avec un e-mail et un mot de passe.
->  Vérification du titulaire par l 'envoie d'un code par sms.
->  Entrer le code et se connecter.
->  En cas d 'oublie de mot de passe ---> réinitialiser le mot de passe.
->  A la réception de la notification---> se connecter
->  proposition d 'emprunt ---> bouton valider, bouton refuser.
+>  Créer un compte client : avec un e-mail et un mot de passe. Vérification du titulaire par l 'envoie d'un code par sms. Entrer le code et se connecter. 
+>  En cas d 'oublie de mot de passe ---> réinitialiser le mot de passe.---> se connecter.
+>  Cliquer sur un lien menant à la proposition.
+>  proposition d 'emprunt ou épargne ---> bouton valider, bouton refuser.
 >  Si validation avoir prix connaissance des conditions et de la somme proposé ---> cocher pour accepter les conditions.
->  compte recrédité
 
 
 A ajouter dans la "Dashboard" du repository.
