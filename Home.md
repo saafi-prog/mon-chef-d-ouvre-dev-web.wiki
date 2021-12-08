@@ -27,28 +27,31 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
    2. valider son inscription par un bouton 'valider'.
 
 * En tant que client, je peux:
-   1. Me connecter à mon compte via un code et un mot de passe qui rentre en utilisant un pavé numérique virtuel.
+   1. Me connecter à mon espace personnelle de compte client via un code et un mot de passe  en utilisant un pavé numérique virtuel.
    2. Valider.
 * En tant que client, je peux
-   1. Réinitialiser son  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
+   1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 * En tant que client, à la réception de  la notification (mail ou sms), je peux:
    1. Me connecter à mon espace personnel.
-   2. Accéder à ma messagerie et cliquer sur le lien de la notification.
+   2. Accéder et cliquer sur le lien de la notification.
    3. Accepter  en validant la proposition d'emprunt via une case à cocher.
-   4. Ne pas accepter la proposition d'emprunt via une case à cocher. 
+   4. Ne pas accepter la proposition d'emprunt via une autre case à cocher. 
 * En tant que client et en cas d'acceptation de la proposition d'emprunt, je peux:
-   1. Choisir la somme via les options proposé: il s'agit de sommes qui augmentent par palier de 50euros et n'excédent pas 300 euros.
+   1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros et n'excédent pas 300 euros.
    2. Prendre connaissance des CG (Conditions Générales) et valider la case 'checkbox' dédiée.
 
-Dans le cas où le client ne dépasse pas le seuil de déclenchement de la notification de la proposition d'emprunt et que le solde dans son compte et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
+Dans le cas où le client  ou le solde dans son compte et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
+
+
 
 
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
 * la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
 
 ## Identifier les principales fonctionnalités.
->  Créer un compte client : avec un e-mail et un mot de passe. Vérification du titulaire par l 'envoie d'un code par sms. Entrer le code et se connecter. 
+>  Créer un espace personnelle de compte client : avec un e-mail et un code.  
+>  Se connecter. 
 >  En cas d 'oublie de mot de passe ---> réinitialiser le mot de passe.--> se connecter.
 >  Cliquer sur un lien menant à la proposition.
 >  proposition d 'emprunt ou épargne ---> bouton valider, bouton refuser.
