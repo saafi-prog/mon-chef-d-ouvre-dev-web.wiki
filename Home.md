@@ -27,9 +27,9 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
    2. valider son inscription par un bouton 'valider'.
 
 * En tant que client, je peux:
-   1. Me connecter à mon espace personnelle de compte client via un code et un mot de passe  en utilisant un pavé numérique virtuel.
+   1. Me connecter à mon espace personnelle de compte client via un code et un identifiant en utilisant un pavé numérique virtuel.
    2. Valider.
-* En tant que client, je peux
+* En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 * En tant que client, à la réception de  la notification (mail ou sms), je peux:
@@ -43,9 +43,9 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 
 Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
 * En tant que client, je peux:
-   1. Me connecter à mon espace personnelle de compte client via un code et un mot de passe  en utilisant un pavé numérique virtuel.
+   1. Me connecter à mon espace personnelle de compte client via un code et identifiant en utilisant un pavé virtuel numérique.
    2. Valider.
-* En tant que client, je peux
+* En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 * En tant que client, à la réception de  la notification (mail ou sms), je peux:
@@ -55,9 +55,7 @@ Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, 
    4. Ne pas accepter la proposition d'épargne via une autre case à cocher. 
 * En tant que client et en cas d'acceptation de la proposition d'épargne, je peux:
    1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros jusqu' à la totalité de son solde restant.
-   2. Prendre connaissance des CG (Conditions Générales) et valider la case 'checkbox' dédiée.
-
-
+   2. Prendre connaissance des CG (Conditions Générales) et valider en cochant la case 'checkbox' dédiée.
 
 
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
@@ -66,9 +64,9 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 ## Identifier les principales fonctionnalités.
 >  Créer un espace personnelle de compte client : avec un e-mail et un code.  
 >  Se connecter. 
->  En cas d 'oublie de mot de passe ---> réinitialiser le mot de passe.--> se connecter.
+>  En cas d 'oublie de mot de passe --> réinitialiser le mot de passe.--> se connecter.
 >  Cliquer sur un lien menant à la proposition.
->  proposition d 'emprunt ou épargne ---> bouton valider, bouton refuser.
+>  proposition d 'emprunt ou épargne --> bouton valider, bouton refuser.
 >  Si validation avoir prix connaissance des conditions générale --> cocher pour accepter les conditions.
 
 
