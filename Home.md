@@ -41,7 +41,21 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
    1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros et n'excédent pas 300 euros.
    2. Prendre connaissance des CG (Conditions Générales) et valider la case 'checkbox' dédiée.
 
-Dans le cas où le client  ou le solde dans son compte et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
+Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
+* En tant que client, je peux:
+   1. Me connecter à mon espace personnelle de compte client via un code et un mot de passe  en utilisant un pavé numérique virtuel.
+   2. Valider.
+* En tant que client, je peux
+   1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
+   2. Valider mon nouveau de passe par un bouton 'valider'.
+* En tant que client, à la réception de  la notification (mail ou sms), je peux:
+   1. Me connecter à mon espace personnel.
+   2. Accéder et cliquer sur le lien de la notification.
+   3. Accepter  en validant la proposition d'épargne via une case à cocher.
+   4. Ne pas accepter la proposition d'épargne via une autre case à cocher. 
+* En tant que client et en cas d'acceptation de la proposition d'épargne, je peux:
+   1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros jusqu' à la totalité de son solde restant.
+   2. Prendre connaissance des CG (Conditions Générales) et valider la case 'checkbox' dédiée.
 
 
 
