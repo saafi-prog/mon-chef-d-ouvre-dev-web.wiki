@@ -68,7 +68,7 @@ Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, 
    1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros jusqu' à la totalité de son 
       solde restant.
    2. Prendre connaissance des CG (Conditions Générales) et valider en cochant la case 'checkbox' dédiée.
-   3. Prise de connaissance d'un récapitulatif de l'opération réalisée.
+   3. Prise de connaissance d'un récapitulatif de l'opération réalisée et vérifier.
 
 * En tant que client je peux retour er à la page d'accueil via un lien pointant vers la cible de la page d 'accueil.
 * En tant que client je peux retourner à la page précédente via un lien pointant vers la cible exemple vers la page de connexion.
