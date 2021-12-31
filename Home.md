@@ -46,7 +46,8 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
    3. Prise de connaissance d'un récapitulatif de l'opération réaliser pour vérifier.
 
 * En tant que client je peux retour er à la page d'accueil via un lien pointant vers la cible de la page d 'accueil.
-* En tant que client je peux retourner à la page précédente via un lien pointant vers la cible exemple vers la page de connexion.
+* En tant que client je peux retourner à la page précédente via un lien pointant vers la cible exemple vers la page de connexion ou bien vers la message 
+  reçus.
   
 Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
 * En tant que client, je peux:
