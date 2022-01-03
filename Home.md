@@ -73,9 +73,10 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 * la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
 
 ## Identifier les principales fonctionnalités.
->  Créer un espace personnelle de compte client : avec un e-mail et un code.  
+>  Créer un espace personnelle de compte client : avec un e-mail et un mot de passe.  
 >  Se connecter.
 >  Se déconnecter.
+>  Retourner à la page précédente. 
 >  En cas d 'oublie de mot de passe --> réinitialiser le mot de passe.--> se connecter.
 >  Cliquer sur un lien menant à la proposition.
 >  proposition d 'emprunt ou épargne --> cocher valider, cocher refuser.
