@@ -3,25 +3,26 @@
 ## Pitch du projet
 quoi( problème) pour qui (utilisateurs) comment (solutions):
 
-Pour éviter se retrouver dans le rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de contrôler son budget 
-en se basant sur les dépenses quotidiennes et les entrées dans le compte bancaire. La gestion est réalisé via une notification ( sms ou e-mail )  envoyé instantanément  au titulaire de compte l'informant du solde qui lui reste **en tant réel**. Le plafond est fixé à 100 euros. Dés que le titulaire du compte bancaire affranchit le plafond ou le dépasse, une notification est envoyée instantanément avec  une proposition d'emprunt. la somme proposé est définie dans une fourchette comprise entre 100euro à 300 euros, avec des options en palier de 50 euros.
-En se connectant à son compte avec son identifiant et un code ,le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt et suivre le processus d'emprunt et aura le contrôle de choisir la somme , soit de ne pas l 'accepter et ignorer l'offre complètement.
+Pour éviter se retrouver dans le rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de gérer son budget 
+en se basant sur les dépenses quotidiennes et les entrées dans le compte bancaire. La gestion est réalisé via une notification ( sms ou e-mail )  envoyé instantanément  au titulaire de compte l'informant du solde qui lui reste **en tant réel**. Le plafond est fixé à 100 euros. Dés que le titulaire du compte bancaire affranchit le plafond ou le dépasse, une notification est envoyée instantanément avec  une proposition d'emprunt. la somme proposé est définie dans une fourchette comprise entre 100 euro à 300 euros, avec des options en palier de 50 euros.
+En se connectant à son compte avec son identifiant ,le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt et suivre le processus d'emprunt et pourra  choisir la somme d 'argent à emprunter, soit de ne pas l'accepter et ignorer l'offre complètement.
 Une autre proposition d'épargne sera envoyé au client par un mail ou  un SMS. Cette notification lui sera proposé vers la fin de chaque mois, à la date du 28 de chaque mois. Elle se déclenche si le compte du client est soldé d'une somme supérieure ou égal à 100 euros. 
 
 quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
 
 **Quoi** : 
-Le client est maitre de la gestion de  son budget dès la réception en temps réel de deux notifications différentes selon les deux cas décrit ci dessous: 
+Le client est maitre de son compte et a la capacité de gérer son budget dès la réception en temps réel de deux notifications différentes selon les deux cas décrit ci dessous: 
  1. solde au compte < 100 proposition d 'emprunt (crédit de consommation);
     Le client peut soit accepter, soit refuser.
  2. Solde au compte > à 100 euros , proposition pour épargner.
     Le client peut soit accepter, soit refuser.
 
 
-Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).
+********Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).******
 
 ## Les utilisateurs de mon applications
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
+
 * Toute personne peut s'inscrire et devenir client. Il:
    1. Peut créer un compte via un formulaire d'inscription.
    2. valider son inscription par un bouton 'valider'.
