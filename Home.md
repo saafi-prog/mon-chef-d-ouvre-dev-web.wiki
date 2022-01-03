@@ -27,14 +27,14 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
    2. valider son inscription par un bouton 'valider'.
 
 * En tant que client, je peux:
-   1. Me connecter à mon espace personnelle de compte client via un code et un identifiant en utilisant un pavé numérique virtuel.
+   1. Me connecter à mon espace personnelle de compte client via un identifiant en utilisant un pavé numérique virtuel.
    2. Valider.
 
 * En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 
-* En tant que client, à la réception de  la notification (mail ou sms), je peux:
+* En tant que client, à la réception de  la notification, je peux:
    1. Me connecter à mon espace personnel.
    2. Accéder et cliquer sur le lien de la notification.
    3. Accepter  en validant la proposition d'emprunt via une case à cocher.
@@ -51,14 +51,14 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
   
 Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
 * En tant que client, je peux:
-   1. Me connecter à mon espace personnelle de compte client via un code et identifiant en utilisant un pavé virtuel numérique.
-   2. Valider.
+   1. Me connecter à mon espace personnelle de compte client via  identifiant en utilisant un pavé virtuel numérique.
+   2. Valider avec un bouton.
 
 * En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 
-* En tant que client, à la réception de  la notification (mail ou sms), je peux:
+* En tant que client, à la réception de  la notification , je peux:
    1. Me connecter à mon espace personnel.
    2. Accéder et cliquer sur le lien de la notification.
    3. Accepter  en validant la proposition d'épargne via une case à cocher.
@@ -81,7 +81,7 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 >  Se connecter. 
 >  En cas d 'oublie de mot de passe --> réinitialiser le mot de passe.--> se connecter.
 >  Cliquer sur un lien menant à la proposition.
->  proposition d 'emprunt ou épargne --> bouton valider, bouton refuser.
+>  proposition d 'emprunt ou épargne --> cocher valider, cocher refuser.
 >  Si validation avoir prix connaissance des conditions générale --> cocher pour accepter les conditions.
 
 
