@@ -70,8 +70,8 @@ Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, 
    2. Prendre connaissance des CG (Conditions Générales) et valider en cochant la case 'checkbox' dédiée.
    3. Prise de connaissance d'un récapitulatif de l'opération réalisée et vérifier.
 
-* En tant que client je peux retour er à la page d'accueil via un lien pointant vers la cible de la page d 'accueil.
-* En tant que client je peux retourner à la page précédente via un lien pointant vers la cible exemple vers la page de connexion.
+* En tant que client je peux retourner à la page d'accueil via un lien pointant vers la cible de la page d'accueil.
+* En tant que client je peux retourner à la page précédente via un lien pointant vers la cible de la page précédente.
 * En tant que client je peux me déconnecter de mon espace personnel à tout moment.
 
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
@@ -79,7 +79,8 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 
 ## Identifier les principales fonctionnalités.
 >  Créer un espace personnelle de compte client : avec un e-mail et un code.  
->  Se connecter. 
+>  Se connecter.
+>  Se déconnecter.
 >  En cas d 'oublie de mot de passe --> réinitialiser le mot de passe.--> se connecter.
 >  Cliquer sur un lien menant à la proposition.
 >  proposition d 'emprunt ou épargne --> cocher valider, cocher refuser.
