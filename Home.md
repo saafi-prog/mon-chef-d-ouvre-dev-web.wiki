@@ -28,7 +28,6 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 
 * En tant que client, je peux:
    1. Me connecter à mon espace personnelle de compte client via un identifiant en utilisant un pavé numérique virtuel.
-   2. Valider.
 
 * En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
@@ -43,14 +42,12 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
 * En tant que client et en cas d'acceptation de la proposition d'emprunt, je peux:
    1. Choisir la somme via les options proposé: il s'agit d'un menu déroulant de sommes qui augmentent par palier de 50euros et n'excédent pas 300 euros.
    2. Prendre connaissance des CG (Conditions Générales) et valider la case 'checkbox' dédiée.
-   3. Prise de connaissance d'un récapitulatif de l'opération réaliser pour vérifier.
-
+  
 
   
 Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
 * En tant que client, je peux:
    1. Me connecter à mon espace personnelle de compte client via  identifiant en utilisant un pavé virtuel numérique.
-   2. Valider avec un bouton.
 
 * En tant que client, je peux:
    1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
