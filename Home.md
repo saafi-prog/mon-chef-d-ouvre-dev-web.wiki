@@ -80,6 +80,7 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 >  Retourner à la page précédente. 
 >  Retourner à la page d'accueil
 >  Réinitialiser le mot de passe.
+>  Récupérer mon identifiant en cliquant sur un bouton récupérer mon identifiant.
 >  Accéder à ma messagerie 
 >  Cliquer sur un lien menant à la proposition.
 >  Proposition d 'emprunt Cocher valider: choisir des options via un menue déroulant des sommes que je voudrais emprunter
