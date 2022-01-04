@@ -4,8 +4,8 @@
 quoi( problème) pour qui (utilisateurs) comment (solutions):
 
 Pour éviter se retrouver dans le rouge ( dépasser son budget) dans son compte bancaire, réaliser une application web qui permet de gérer son budget 
-en se basant sur les dépenses quotidiennes et les entrées dans le compte bancaire. La gestion est réalisé via une notification ( sms ou e-mail )  envoyé instantanément  au titulaire de compte l'informant du solde qui lui reste **en tant réel**. Le plafond est fixé à 100 euros. Dés que le titulaire du compte bancaire affranchit le plafond ou le dépasse, une notification est envoyée instantanément avec  une proposition d'emprunt. la somme proposé est définie dans une fourchette comprise entre 100 euro à 300 euros, avec des options en palier de 50 euros.
-En se connectant à son compte avec son identifiant ,le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt et suivre le processus d'emprunt et pourra  choisir la somme d 'argent à emprunter, soit de ne pas l'accepter et ignorer l'offre complètement.
+en se basant sur les dépenses quotidiennes et les entrées dans le compte bancaire. La gestion est réalisé via une notification ( sms ou e-mail )  envoyé instantanément  au titulaire de compte l'informant du solde qui lui reste **en tant réel**. Le plafond est fixé à 100 euros. Dés que le titulaire du compte dépasse le plafond, une notification est envoyée instantanément avec  une proposition d'emprunt. la somme d'emprunt proposé est définie dans une fourchette comprise entre 100 euro à 300 euros, avec des options en palier de 50 euros.
+En se connectant à son compte, le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt et suivre le processus d'emprunt et pourra  choisir la somme d 'argent à emprunter, soit de ne pas l'accepter et ignorer l'offre complètement.
 
 
 quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
@@ -15,7 +15,7 @@ Le client est maitre de son compte et a la capacité de gérer son budget dès l
  1. solde au compte < 100 proposition d 'emprunt (crédit de consommation);
     Le client peut :
     -Accepter la proposition 
-    -Refuser la proposition
+    -Ignorer la proposition
 
 
 ********Objectif: résumer tout ça en quelques phrases synthétiques(4/5 phrases).******
@@ -23,16 +23,16 @@ Le client est maitre de son compte et a la capacité de gérer son budget dès l
 ## Les utilisateurs de mon applications
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
 
-* Toute personne peut s'inscrire et devenir client. Il:
+* Toute personne titulaire d 'un compte bancaire peut s'inscrire. Il:
    1. Peut créer un compte via un formulaire d'inscription.
-   2. valider son inscription par un bouton 'valider'.
+   2. Le valider
 
 * En tant que client, je peux:
-   1. Me connecter à mon espace personnelle et le configurer avec mon numéro IBAN en choisissant la banque à laquelle est affilié.
-   2. le client peut choisir retrouver sa banque dans une  liste déroulante de principales banques françaises.
+   1. Me connecter à mon espace personnel et le configurer avec mon numéro IBAN en choisissant la banque à laquelle est affilié.
+   2. le client peut choisir sa banque dans une liste.
 
 * En tant que client, je peux:
-   1. Réinitialiser mon  mot de passe en cas d'oublie, via un formulaire de réinitialisation.
+   1. Réinitialiser mon  mot de passe, via un formulaire de réinitialisation.
    2. Valider mon nouveau de passe par un bouton 'valider'.
 
 * En tant que client, à la réception de  la notification, je peux:
