@@ -76,12 +76,17 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 ## Identifier les principales fonctionnalités.
 >  Créer un espace personnelle de compte client : avec un e-mail et un mot de passe.  
 >  Se connecter.
->  Se déconnecter.
+>  Se déconnecter avec un lien de déconnexion.
 >  Retourner à la page précédente. 
->  En cas d 'oublie de mot de passe --> réinitialiser le mot de passe.--> se connecter.
+>  Retourner à la page d'accueil
+>  Réinitialiser le mot de passe.
+>  Accéder à ma messagerie 
 >  Cliquer sur un lien menant à la proposition.
->  proposition d 'emprunt ou épargne --> cocher valider, cocher refuser.
->  Si validation avoir prix connaissance des conditions générale --> cocher pour accepter les conditions.
+>  Proposition d 'emprunt Cocher valider: choisir des options via un menue déroulant des sommes que je voudrais emprunter
+                          Cocher refuser: si je ne veux pas emprunter d'argent.
+>  Proposition d 'épargne : Si oui: prendre connaissance des CG et  cocher une case valider.
+                            Si non: cocher une case refuser.
+                          
 
 
 A ajouter dans la "Dashboard" du repository.
