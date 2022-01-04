@@ -46,7 +46,7 @@ Détailler le "qui", les rôles, qui fait quoi dans mon application.
   
 
   
-Dans le cas où le solde du client en fin du mois  et supérieure à 100 euros, il reçoit une notification l'informant d'une proposition d'épargne.
+Dans le cas où le solde du client à la fin du mois  est supérieure à 100 euros, il reçoit une notification pour une proposition d'épargne.
 * En tant que client, je peux:
    1. Me connecter à mon espace personnelle de compte client via  identifiant en utilisant un pavé virtuel numérique.
 
