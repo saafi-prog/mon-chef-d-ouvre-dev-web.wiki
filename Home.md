@@ -66,6 +66,7 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 >  Accéder à mon relevé compte bancaire
 >  Valider une proposition d'emprunt
 >  Choisir des options via un menue déroulant.
+>  Accéder à mon historique
                           
 
                           
