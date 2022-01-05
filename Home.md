@@ -10,7 +10,7 @@ En se connectant à son compte, le client se rend au lien de la notification et 
 quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
 
 **Quoi** : 
-Tout utilisateur en possession d'un IBAN pourrait créer un compte. Il le configura avec son code IBAN qui permet de récupérer les données relatives à son relevée de son compte bancaire. 
+Tout utilisateur en possession d'un IBAN pourrait créer un compte. Il le configura avec son code IBAN qui permet de récupérer les données relatives au relevée de son compte bancaire. 
 L'utilisateur est maitre de son compte. Il a la capacité de gérer son budget. Il reçoit la notification qui l'informe du dépassement du plafond. 
  1. Solde au compte < 100 proposition d'emprunt (crédit de consommation);
     Le client peut :
