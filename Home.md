@@ -4,7 +4,7 @@
 quoi( problème) pour qui (utilisateurs) comment (solutions):
 
 Afin d'éviter de se retrouver dans le rouge ( dépasser son budget) dans son compte bancaire, je voudrais réaliser une application web qui permet de gérer le budget. Le principe consiste  à calculer le solde restant dans le compte  à partir des dépenses quotidiennes et les entrées dans le compte bancaire de l'utilisateur. La gestion est réalisé via une notification qui est envoyé instantanément  au titulaire de compte . Cette notification sert à alerter l'utilisateur du solde qui lui reste dans son compte bancaire **en tant réel**. Le plafond est fixé à 100 euros. la notification se déclenche dés que le titulaire du compte dépasse le plafond. Elle lui est adressé avec une proposition d'emprunt. L'utilisateur pourrait prétendre à un emprunt qui  est définie dans une fourchette comprise entre 100 euro à 500 euros, avec des options qui augmentent en palier de 100 euros.
-En se connectant à son compte, le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité soit  d'accepter la proposition d 'emprunt et de suivre le processus d'emprunt. Il pourra  de choisir la somme d'argent à emprunter. Autrement il pourras ne pas l'accepter et ignorer l'offre complètement.
+En se connectant à son compte, le client se rend au lien de la notification et prend connaissance de la proposition. Il aura  la possibilité   d'accepter la proposition d 'emprunt et de suivre le processus d'emprunt. Il pourra  de choisir la somme d'argent à emprunter. Comme il pourras également  ne pas l'accepter et ignorer l'offre tout simplement.
 
 
 quoi( besoins) pour qui (rôles) comment (réponses aux besoins).
