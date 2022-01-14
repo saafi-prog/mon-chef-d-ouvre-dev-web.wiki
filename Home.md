@@ -56,17 +56,17 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 >  Créer un espace personnelle. 
 >  Réinitialiser mon mot de passe 
 >  Se connecter.
->  Se déconnecter avec un lien de déconnexion.
+>  Se déconnecter .
 >  Retourner à la page d'accueil
 >  Configurer mon  espace personnel.
 >  Ajouter un IBAN
 >  Modifier un IBAN
->  Accéder à mes notification 
->  Cliquer sur un lien menant à la proposition.
->  Accéder à mon relevé compte bancaire
->  Valider une proposition d'emprunt
+>  Accéder à ma messagerie. 
+>  Cliquer sur un lien pour emprunter.
+>  Accéder à mon relevé de compte bancaire
+>  Valider ma procédure d'emprunt
 >  Choisir des options via un menue déroulant.
->  Accéder à mon historique
+>  Accéder à mon historique ??
                           
 
                           
