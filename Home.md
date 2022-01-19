@@ -21,9 +21,10 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 
 
 # Public, type d'utilisateur, personne:
-* Visiteur/Anonyme/ Internaute:
-Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
-* la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
+* Visiteur/Anonyme/ Internaute: Identifier les utilisateurs qui n'ont pas un IBAN valide.
+* Visiteur détenteur d'un compte bancaire avec un IBAN valide. 
+* Administrateurs: supprimer les les comptes client dont le IBAN devient invalide suite à la fermeture de leur compte bancaire ou changement de banque et n'ont modifier (mettre à jour) leur IBAN dans la rubrique configuration.
+
 
 ## Identifier les principales fonctionnalités.
 
@@ -41,7 +42,7 @@ Administrateurs: un rôle qui permet de tout faire dans mon application, comme �
 
 # Zoning
 # Wireframes
-# Site map
+# Site Map
 # Charte graphique
                           
 
