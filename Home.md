@@ -1,6 +1,6 @@
 # Wiki de mon projet chef d'œuvre BANKING
 
-#Résumé de mon projet
+# Résumé de mon projet
 Banking est une application web qui permet de gérer le budget. Le principe consiste  à calculer le solde restant dans le compte  à partir des dépenses quotidiennes et les recettes dans un compte bancaire. L'application est destinée de toute personne ayant compte BANCAIRE avec IBAN, et tout particulièrement au foyer modeste. La gestion est réalisé via une notification qui est envoyé instantanément  au titulaire de compte . Elle sert à alerter l'utilisateur, du solde qui lui reste dans son compte bancaire **en tant réel**. Le plafond est fixé à 100 euros. La notification se déclenche dés que le titulaire du compte dépasse ce plafond. Elle lui est adressé pour lui informer de son solde et lui inviter à réaliser un emprunt d'argent, au lieu de se retrouver dans le rouge. L'utilisateur pourrait prétendre à un emprunt qui  est définie dans une fourchette comprise entre un minimum de 100 euro jusqu'à un maximum de 500 euros, avec des options qui augmentent en palier de 100 euros.
 En se connectant à son compte, le client se rend à sa messagerie et prend connaissance de la proposition. Il aura  la possibilité   d'accepter la proposition d 'emprunt et de suivre le processus d'emprunt. Il pourra la possibilité de choisir la somme d'argent à emprunter. Comme il pourras également  ne pas l'accepter et ignorer l'offre tout simplement.
 
