@@ -21,53 +21,28 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 
 
 # Public, type d'utilisateur, personne:
-
-
-* En tant qu'utilisateur  titulaire d 'un IBAN, je peux::
-   1. Créer un compte via un formulaire d'inscription.
-   2. Le valider
-
-* En tant qu'utilisateur, je peux:
-   1. Me connecter à mon espace personnel et le configurer avec mon numéro IBAN .
-   2. je peux choisir ma banque à laquelle je suis affilié dans une liste.
-
-* En tant qu'utilisateur, je peux:
-   1. Réinitialiser mon  mot de passe, via un formulaire de réinitialisation.
-   2. Valider mon nouveau mot de passe.
-
-* En tant qu'utilisateur, à la réception de  la notification, je peux:
-   1. Me connecter à mon espace personnel.
-   2. Accéder à ma messagerie  et prend connaissance de la notification.
-   3. Accepter  la proposition et suivre le processus d'emprunt.
-   4. Ne pas accepter la proposition d'emprunt en ignorant la proposition. 
-
-* En tant qu'utilisateur et en cas d'acceptation de la proposition d'emprunt, je peux:
-   1. Choisir la somme parmi les options proposées qui augmentent par palier de 100euros et n'excédent pas 500 euros.
-   2. Prendre connaissance et valider les CG (Conditions Générales) .
-
-* En tant qu'utilisateur je peux retourner à la page d'accueil.
-* En tant qu'utilisateur je peux me déconnecter de mon espace personnel à tout moment.
-
+* Visiteur/Anonyme/ Internaute:
 Administrateurs: un rôle qui permet de tout faire dans mon application, comme éditer, modifier, supprimer n'importe quelle données.
 * la banque : car elle peut lui refuser sa validation d 'emprunt selon son profil bancaire.
 
 ## Identifier les principales fonctionnalités.
 
-* Créer un espace personnelle. 
-* Réinitialiser mon mot de passe 
-* Se connecter.
-* Se déconnecter .
-* Retourner à la page d'accueil
-* Configurer mon  espace personnel.
-* Ajouter un IBAN
-* Modifier un IBAN
-* Accéder à ma messagerie. 
-* Cliquer sur un lien pour emprunter.
-* Accéder à mon relevé de compte bancaire
-* Valider ma procédure d'emprunt
-* Choisir des options via un menue déroulant.
-* Accéder à mon historique ??
-* Connaissance des conditions générale
+* Créer un compte. 
+* S'authentifier.
+* Retrouver la page d'accueil
+* Configurer son compte personnel.
+* Ajouter un IBAN.
+* Modifier un IBAN.
+* Consulter la messagerie. 
+* Emprunter et choisir la somme à emprunter.
+* Consulter mon relevé de compte bancaire.
+* Consulter à mon historique ??
+* Connaissance des conditions générale.
+
+# Zoning
+# Wireframes
+# Site map
+# Charte graphique
                           
 
                           
