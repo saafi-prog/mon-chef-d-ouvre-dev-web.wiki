@@ -11,19 +11,22 @@ En se connectant à son compte, le client se rend à sa messagerie et prend conn
 * Eviter de se retrouver en difficulté financière qui s'accumule au fil du temps. 
 Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre de la gestion de son compte: 
 * S'inscrire dans une application simple d'utilisation directe dans son contenue et ces propositions, claire et facile à son utilisation et respectueuse sa la volonté.  
-* Arrêter les pratiques bancaires couteuses. 
+* Arrêter les pratiques bancaires couteuses et subir la pratique des taux faramineux en facilitant le retrait d'argent au delà de son solde.
 * Il pourras choisir un emprunt à des taux très avantageux à ceux pratiqués par les banques quant il se retrouve dans le rouge .
-* L'emprunt  permettra de finir les mois sans se soucier de se retrouver dans le rouge.
-* C'est l'utilisateur qui décide de la somme à emprunter  
+* L'emprunt  permettra de finir confortablement les fins des mois sans se soucier de se retrouver dans le rouge.
+* Le titulaire du compte décide de la somme à emprunter.  
 * Gérer son compte d'une manière plus responsable et consciencieuse.
-* Respecter la volonté de détenteur d'un compte bancaire d'avoir un emprunt à une somme qui le fixera.
+* Respecter la volonté de détenteur d'un compte bancaire d'avoir un emprunt à une somme dont il choisit le montant.
+* Réponse rapide et traité  et prise en compte de la demande d'emprunt dans la journée ce qui permet les délais d'attente long et la paperasse compliquées.
+* Eviter la frustration et la déception des titulaire de compte. 
+
 
 
 
 # Public, type d'utilisateur, personne:
-* Visiteur/Anonyme/ Internaute: Identifier les utilisateurs qui n'ont pas un IBAN valide.
+* Visiteur/Anonyme/ Internaute: Identifier les utilisateurs qui n'ont pas un IBAN valide de ceux  qui ont l'IBAN valide.
 * Visiteur détenteur d'un compte bancaire avec un IBAN valide. 
-* Administrateurs: supprimer les les comptes client dont le IBAN devient invalide suite à la fermeture de leur compte bancaire ou changement de banque et n'ont modifier (mettre à jour) leur IBAN dans la rubrique configuration.
+* Administrateurs: supprimer les comptes client dont le IBAN devient invalide suite à la fermeture de leur compte bancaire ou changement de banque et n'ont pas mis à jour leur IBAN dans la rubrique configuration.
 
 
 ## Identifier les principales fonctionnalités.
@@ -43,7 +46,17 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 # Zoning
 # Wireframes
 # Site Map
+
 # Charte graphique
+*Couleurs:
+> Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire.
+> Le rouge: symbolisant les débit et les dépenses.
+> Le logo: une couronne: pour signifier que le titulaire du compte bancaire est maitre de la gestion de son compte. La couronne est de couleur verte.
+> Le label: Banking: en couleur rouge pour la perception. Le B en majuscule: si pour mettre l 'accent qu'il s'agit d 'une application dans le domaine bancaire. le K en majuscule: c 'est pour King: symbolisant les titulaires du compte.
+> Les polices: ...
+
+
+
                           
 
                           
