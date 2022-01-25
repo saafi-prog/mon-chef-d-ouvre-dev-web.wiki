@@ -49,11 +49,13 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 
 # Charte graphique
 *Couleurs:
-> Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire.
-> Le rouge: symbolisant les débit et les dépenses.
-> Le logo: une couronne: pour signifier que le titulaire du compte bancaire est maitre de la gestion de son compte. La couronne est de couleur verte.
-> Le label: Banking: en couleur rouge pour la perception. Le B en majuscule: si pour mettre l 'accent qu'il s'agit d 'une application dans le domaine bancaire. le K en majuscule: c 'est pour King: symbolisant les titulaires du compte.
-> Les polices: ...
+          * Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire.
+          * Le rouge: symbolisant les débit et les dépenses.
+          * Le logo: une couronne: pour signifier que le titulaire du compte bancaire est maitre de la gestion de son compte. La couronne est de couleur 
+            verte.
+          * Le label: Banking: en couleur rouge pour la perception. Le B en majuscule: si pour mettre l 'accent qu'il s'agit d 'une application dans le 
+            domaine bancaire. le K en majuscule: c 'est pour King: symbolisant les titulaires du compte.
+          * Les polices: ...
 
 
 
