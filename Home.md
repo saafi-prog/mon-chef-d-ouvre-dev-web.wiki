@@ -48,6 +48,7 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 # Site Map
 
 # Charte graphique
+
 *Couleurs:
           * Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire.
           * Le rouge: symbolisant les débit et les dépenses.
