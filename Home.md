@@ -30,18 +30,17 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 
 
 ## Identifier les principales fonctionnalités.
-
 * Créer un compte. 
 * S'authentifier.
-* Retrouver la page d'accueil
+* Réinitialiser le mot de passe.
+* Retrouver à la page d'accueil
 * Configurer son compte personnel.
 * Ajouter un IBAN.
 * Modifier un IBAN.
 * Consulter la messagerie. 
-* Emprunter et choisir la somme à emprunter.
-* Consulter mon relevé de compte bancaire.
-* Consulter à mon historique ??
-* Connaissance des conditions générale.
+* Emprunter et choisir la somme d'argent à emprunter.
+* Consulter le relevé de compte bancaire.
+* Connaissance des conditions générale d'utilisation.
 
 # Zoning
 # Wireframes
@@ -51,12 +50,17 @@ Avec cette application l'utilisateur, détenteur d'un compte bancaire est maitre
 
 *Couleurs:
           * Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire.
-          * Le rouge: symbolisant les débit et les dépenses.
-          * Le logo: une couronne: pour signifier que le titulaire du compte bancaire est maitre de la gestion de son compte. La couronne est de couleur 
-            verte.
-          * Le label: Banking: en couleur rouge pour la perception. Le B en majuscule: si pour mettre l 'accent qu'il s'agit d 'une application dans le 
-            domaine bancaire. le K en majuscule: c 'est pour King: symbolisant les titulaires du compte.
-          * Les polices: ...
+          * L'orangé: Symbolisant la notification du solde restant. c'est une alerte et pour attirer l'attention (perception)
+          * Le logo: est situé à gauche dans la barre de navigation. Il est composé d'une couronne: pour signifier que l 'utilisateur de l'application 
+            est maitre de la gestion de son compte. La couronne est de couleur verte.
+          * Le Nom Banking: en couleur orange pour la perception. Le B en majuscule: afin de mettre l'accent qu'il s'agit d'une application dans le 
+            domaine bancaire. le K en majuscule: c'est pour King: symbolisant les utilisateurs de l'application.
+            On retrouve 
+* Les polices: les  titres en gras et le reste du texte en régular: pour plus d'accessibilité et lisibilité, et permet de s'adresser au plus grand nombre 
+  d'utilisateurs et les utilisateurs en situation de handicap
+            La police utilisé est : rototo. 
+* Tous les liens sont d'une couleur blanche pour un contraste avec l'arrière plan de la nav-bar.
+* Le pied de page est désigné par une ligne horizontale et permet de le distinguer du contenue principal. on retrouve les CGU, et le copyright.
 
 
 
