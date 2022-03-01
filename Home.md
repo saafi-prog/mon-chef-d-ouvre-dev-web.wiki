@@ -8,13 +8,14 @@ En se connectant à son compte, l'utilisateur se rend à sa messagerie et prend 
 # Benchmark, étude de la concurrence
 
 Les banques : 
+* Gestion asynchrone du compte bancaire par rapport aux dépenses. 
 * L'utilisateur se retrouve dans le rouge sans être averti du dépassement de son solde.   
 * Imposer des taux excessif si retrait au delà de ses capacités financières, ce qui conduit l'endettement.
 * Se retrouver en difficulté financière qui s'accumule au fil des mois.
 * La demande d'emprunt passe par une procédure complexe et les délais de réponse sont longs.
 * L'utilisateur est tributaire de la réponse qui lui serais réservé suite à une demande d 'emprunt.
 * Aucune garanti d'une réponse favorable.
-* Manque de clareté par rapport au taux pratiqué pour un prêt.
+* Manque de clarté par rapport au taux pratiqué pour un prêt.
 * Décalage entre le solde affiche par rapport au solde réel.
   
 Avec l'application BanKing: 
@@ -28,13 +29,13 @@ Avec l'application BanKing:
 * L'emprunt  permettra de finir confortablement les fins des mois sans se soucier de se retrouver dans le rouge.
 * L'utilisateur décide la somme à emprunter sans avoir recours à l 'accord de son conseiller bancaire.  
 * Gérer son compte d'une manière plus responsable et consciencieuse.
-* L'application permet de gérer plusieurs compte à la fois et en temps réel.
+* L'application permet de gérer plusieurs compte à la fois et en temps réel. Il luis suffit de configurer son compte utilisateur et de rajouter ou modifier son IBAN.
 * Respecter la volonté de détenteur d'un compte bancaire d'avoir un emprunt à une somme dont il choisit le montant.
 * Prise en compte rapide et effective de la demande d'emprunt dans la journée ce qui permet les délais d'attente long observé dans les autres banques.
 * Eviter la frustration et la déception des titulaire de compte. 
 
 # Public, type d'utilisateur, personne:
-* Visiteur/Anonyme/ Internaute: Identifier les utilisateurs qui n'ont pas un IBAN valide de ceux  qui ont l'IBAN valide.
+* Visiteur/Anonyme/ Internaute: Identifier les utilisateurs qui n'ont pas un IBAN valide de ceux  qui ont un IBAN valide.
 * Visiteur détenteur d'un compte bancaire avec un IBAN valide. 
 * Administrateurs: supprimer les comptes utilisateurs dont le IBAN devient invalide suite à la fermeture de leur compte bancaire ou un changement de banque, et qui n'ont pas mis à jour leur IBAN dans la rubrique configuration.
 
@@ -60,7 +61,7 @@ Avec l'application BanKing:
 # Charte graphique
 
 *Couleurs:
-          * Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire notammment l'argent cédité suite à une demande d'emprunt.
+          * Le vert: symbolisant les recettes et les bénéfices dans le compte bancaire notamment l'argent crédité suite à une demande d'emprunt.
           * L'orangé: Symbolisant la notification du solde restant. c'est avertissement  pour attirer l'attention (perception) de l'utilisateur.
           * Le logo: est situé à gauche dans la barre de navigation. Il est composé d'une couronne: pour signifier que l 'utilisateur de l'application 
             est maitre de la gestion de son compte. La couronne est de couleur verte.
@@ -69,7 +70,7 @@ Avec l'application BanKing:
             On retrouve 
 * Les polices: les  titres en gras et le reste du texte en régular: pour plus d'accessibilité et lisibilité, et permet de s'adresser au plus grand nombre 
   d'utilisateurs et les utilisateurs en situation de handicap
-            La police utilisé est : rototo. 
+            La police utilisé est : open sans. 
 * Tous les liens sont d'une couleur blanche pour un contraste avec l'arrière plan de la nav-bar.
 * Le pied de page est désigné par une ligne horizontale et permet de le distinguer du contenue principal. on retrouve les CGU, et le copyright.
 
